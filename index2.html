@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda 2030 - Problemática</title>
+    <style>
+        :root {
+            --azul-profundo: #011f4b;
+            --azul-marino: #03396c;
+            --azul-claro: #005b96;
+            --turquesa: #00b4d8;
+            --aguamarina: #90e0ef;
+            --coral: #ff7b54;
+            --arena: #eaf9ff;
+            --texto: #022b3a;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: var(--arena);
+            color: var(--texto);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--azul-profundo), var(--azul-marino));
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+            position: relative;
+        }
+
+        .btn-inicio {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: var(--turquesa);
+            color: white;
+            font-weight: bold;
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn-inicio:hover {
+            background: var(--coral);
+            color: white;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 3rem auto;
+            background: white;
+            padding: 2rem 3rem;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: var(--azul-claro);
+            border-left: 6px solid var(--turquesa);
+            padding-left: 10px;
+            font-size: 1.8rem;
+        }
+
+        .problematica {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .problema {
+            flex: 1 1 280px;
+            background: var(--aguamarina);
+            border-radius: 8px;
+            padding: 1.5rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-left: 5px solid var(--turquesa);
+        }
+
+        .problema:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: var(--azul-marino);
+            color: white;
+            margin-top: 3rem;
+        }
+        nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  padding: 1.5rem;
+}
+
+nav .btn {
+  background: #0077b6;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.35s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+nav .btn:hover {
+  background: #00b4d8;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+    </style>
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="btn-inicio">Inicio</a>
+ 
+        <h1>Agenda 2030</h1>
+        <p>Construyendo un futuro sostenible para todos</p>
+    </header>
+<nav>
+      
+  
+      
+      <a href="index2.html" class="btn">Problematica</a>
+      <a href="index3.html" class="btn">Mision y Vision</a>
+      <a href="index4.html" class="btn">Campañas</a>
+    </nav>
+    <section>
+        <h2>Problemática Global</h2>
+        <p>La Agenda 2030 plantea 17 Objetivos de Desarrollo Sostenible (ODS) para enfrentar los desafíos que amenazan el equilibrio del planeta, la equidad social y la prosperidad económica. Sin embargo, aún existen grandes problemáticas que dificultan su cumplimiento.</p>
+        
+        <div class="problematica">
+            <div class="problema">
+                <h3>🌍 Cambio Climático</h3>
+                <p>El aumento de las temperaturas globales genera fenómenos extremos, pérdida de biodiversidad y desastres naturales que afectan principalmente a las comunidades más vulnerables.</p>
+            </div>
+
+            <div class="problema">
+                <h3>💧 Escasez de Agua</h3>
+                <p>Más de 2 mil millones de personas viven sin acceso a agua potable. La contaminación y la sobreexplotación de los recursos hídricos agravan esta crisis.</p>
+            </div>
+
+            <div class="problema">
+                <h3>🍞 Pobreza y Hambre</h3>
+                <p>A pesar de los avances, millones de personas continúan viviendo en condiciones de pobreza extrema y desnutrición.</p>
+            </div>
+
+            <div class="problema">
+                <h3>🏭 Desigualdad Económica</h3>
+                <p>La concentración de riqueza, la falta de empleo digno y las brechas de género continúan siendo obstáculos para un desarrollo justo y equitativo.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <small>ECO MAR — © 2025 Agenda 2030 | Inspirando acciones sostenibles</small>
+    </footer>
+</body>
+</html>
